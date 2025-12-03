@@ -1,0 +1,8 @@
+.venv/
+venv/
+.idea/
+data/
+data_raw/
+checkpoints/
+__pycache__/
+*.pyc
